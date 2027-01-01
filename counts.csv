@@ -1,0 +1,10 @@
+metric,query_record,questions,baseline,query_han_to_digit,pr342
+top1,forward,8,3,8,8
+top1,reverse,8,0,0,8
+top1,same_han,8,8,0,8
+top1,same_digits,8,8,8,8
+answer_correct,forward,8,5,8,8
+answer_correct,reverse,8,1,1,8
+answer_correct,unanswerable,8,8,8,8
+top3,forward,8,5,8,8
+top3,reverse,8,1,1,8
