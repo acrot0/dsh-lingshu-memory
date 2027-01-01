@@ -1,0 +1,13 @@
+metric,group,trials,base_434b939,review_bc9b5c9,revised
+baseline_order,except,4,4,0,4
+baseline_order,skip,4,4,0,4
+baseline_order,withdrawn,4,4,0,4
+baseline_order,cancelled,4,4,4,4
+baseline_order,sport,4,4,0,4
+baseline_order,division,4,4,0,4
+target_first,han,36,16,36,36
+target_first,digit,36,18,36,36
+target_first,fullwidth,36,19,36,36
+large_target_first,han,24,5,24,24
+large_target_first,han_other,32,7,32,32
+large_target_first,both,24,5,24,5

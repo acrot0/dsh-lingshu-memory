@@ -1,0 +1,9 @@
+readOnlyHint,destructiveHint,openWorldHint,runs,tools_list,tools_call,expected_payload,approval_text
+omitted,omitted,omitted,4,4,0,0,4
+omitted,false,omitted,4,4,0,0,4
+omitted,omitted,false,4,4,0,0,4
+omitted,false,false,4,4,4,4,0
+true,omitted,omitted,4,4,4,4,0
+true,false,omitted,4,4,4,4,0
+true,omitted,false,4,4,4,4,0
+true,false,false,4,4,4,4,0
